@@ -41,7 +41,7 @@
     "prepublishOnly": "pnpm run build"
   },
   "dependencies": {
-    "posthtml": "^0.16.7"
+    "posthtml": "^0.17.0"
   },
   "devDependencies": {},
   "peerDependencies": {
